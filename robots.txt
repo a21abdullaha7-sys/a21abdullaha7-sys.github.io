@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a21abdullaha7-sys.github.io/free-cinema/sitemap.xml
+Sitemap: https://a21abdullaha7-sys.github.io/free-books/sitemap.xml
+Sitemap: https://a21abdullaha7-sys.github.io/free-manga/sitemap.xml
